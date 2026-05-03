@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Gauranshi 👋
 
-<!--
-**Gauranshi-Agarwal/Gauranshi-Agarwal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science undergraduate passionate about developing efficient, scalable, and creative solutions. I enjoy working on projects that combine logic with real-world applications.
 
-Here are some ideas to get you started:
+### 💻 Technical Skills
+- Languages: c, C++, Java, Python  
+- Tools: Canva, ArcGIS  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects & Interests
+- Image Processing (without external libraries)  
+- AR/VR in Education  
+- Software Development  
+
+### 🌟 Beyond Tech
+I believe in creativity beyond code — from designing to dancing.
+
+---
+📌 “Consistency > Perfection”
